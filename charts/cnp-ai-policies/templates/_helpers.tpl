@@ -19,7 +19,8 @@ made with the agent's token, the Anthropic server tool (webSearch).
 {{- $p := include "cnp-ai.project" . -}}
 {{- $ai := .Values.ai -}}
 {{- $gw := .Values.gateway -}}
-{{- $projectModels := dig "models" (list "claude-haiku-5-5") $ai -}}
+{{- /* An empty list means Haiku too: default treats [] as empty. */ -}}
+{{- $projectModels := dig "models" (list) $ai | default (list "claude-haiku-5-5") -}}
 {{- $projectWebSearch := dig "webSearch" false $ai -}}
 {{- $clients := dict -}}
 {{- $agents := dig "agents" (list) $ai -}}
