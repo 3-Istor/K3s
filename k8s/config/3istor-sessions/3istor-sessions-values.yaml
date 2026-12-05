@@ -21,5 +21,7 @@ env:
     value: "https://sessions.3istor.com/api/google/calendar/callback"
   - name: SESSION_TTL_MINUTES
     value: "480"
+  - name: MANAGER_EMAIL
+    value: "brianperret.pro@gmail.com"
 
 existingSecret: "3istor-sessions-secrets"
