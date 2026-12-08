@@ -70,12 +70,6 @@ variable "dc_ip" {
   default     = "176.132.254.63"
 }
 
-variable "domain_name" {
-  description = "The domain name for the 3istor Cluster."
-  type        = string
-  default     = "3istor.com"
-}
-
 variable "cloudflare_account_id" {
   description = "Cloudflare Account ID"
   type        = string
