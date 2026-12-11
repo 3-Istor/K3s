@@ -11,7 +11,7 @@ resources:
 helmCharts:
   - name: zot
     repo: https://zotregistry.dev/helm-charts
-    version: 0.1.134
+    version: 0.1.135
     releaseName: zot
     namespace: zot
     valuesFile: values.yaml
