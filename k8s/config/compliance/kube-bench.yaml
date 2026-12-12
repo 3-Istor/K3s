@@ -114,7 +114,7 @@ spec:
                   add: ["SYS_CHROOT", "DAC_READ_SEARCH"]
           containers:
             - name: upload
-              image: docker.io/amazon/aws-cli:2.27.0@sha256:e3e329e1d2894b7b4bbb0aacacd0a155262159b2e7a3b4275eb1f24046d3e06c
+              image: docker.io/amazon/aws-cli:2.42.5@sha256:4e569d37c0b93893f660946f9b00a442b1172b1c4ba86338a3a1af3937ed62b5
               command: ["bash", "/scripts/upload.sh"]
               env:
                 - name: TOOL
@@ -259,7 +259,7 @@ spec:
                   add: ["SYS_CHROOT", "DAC_READ_SEARCH"]
           containers:
             - name: upload
-              image: docker.io/amazon/aws-cli:2.27.0@sha256:e3e329e1d2894b7b4bbb0aacacd0a155262159b2e7a3b4275eb1f24046d3e06c
+              image: docker.io/amazon/aws-cli:2.42.5@sha256:4e569d37c0b93893f660946f9b00a442b1172b1c4ba86338a3a1af3937ed62b5
               command: ["bash", "/scripts/upload.sh"]
               env:
                 - name: TOOL
