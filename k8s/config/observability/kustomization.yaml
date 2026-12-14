@@ -100,7 +100,7 @@ helmCharts:
 
   - name: victoria-metrics-operator
     repo: https://victoriametrics.github.io/helm-charts/
-    version: 0.68.2
+    version: 0.69.0
     releaseName: vm-operator
     namespace: observability
     valuesFile: values-vm-operator.yaml
