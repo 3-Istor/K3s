@@ -112,7 +112,7 @@ spec:
             matchLabels: *labels
       containers:
         - name: otelcol
-          image: docker.io/otel/opentelemetry-collector-k8s:0.165.0
+          image: docker.io/otel/opentelemetry-collector-k8s:0.166.0
           args:
             - --config=/conf/config.yaml
             # An env var rather than a mounted file: a missing ConfigMap
