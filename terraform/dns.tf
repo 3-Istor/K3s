@@ -20,6 +20,17 @@ resource "cloudflare_dns_record" "vpn" {
   proxied = false
 }
 
+# OpenStack (Kolla) VIP on the home LAN: Horizon, the public API endpoints and the noVNC console.
+# A private address on purpose: only reachable from the LAN or through the WireGuard VPN.
+resource "cloudflare_dns_record" "cloud" {
+  zone_id = var.cloudflare_zone_id
+  name    = "cloud"
+  type    = "A"
+  content = "192.168.1.210"
+  ttl     = 300
+  proxied = false
+}
+
 #########################################################################
 
 ######################## CNAME 3Istor Cluster ########################
