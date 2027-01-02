@@ -68,7 +68,7 @@ spec:
                   drop: ["ALL"]
           containers:
             - name: upload
-              image: docker.io/amazon/aws-cli:2.27.0@sha256:e3e329e1d2894b7b4bbb0aacacd0a155262159b2e7a3b4275eb1f24046d3e06c
+              image: docker.io/amazon/aws-cli:2.44.5@sha256:ac9e777bb646806860458cb4f10d89301e3208f3c0e8d44dc20fc47af12d0835
               command: ["bash", "/scripts/upload.sh"]
               env:
                 - name: TOOL
